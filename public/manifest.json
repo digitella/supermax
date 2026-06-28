@@ -1,0 +1,20 @@
+{
+  "short_name": "MAX Multi",
+  "name": "MAX Multi-Account Wrapper",
+  "icons": [
+    {
+      "src": "https://media-manager-c.questera.ai/greta-media/88577bf33df42fc0146f97d319dec09e53e853cea0703950ad5359a5e5d96838b999b0f46937cf1ca2813cf9b0cbaa03/images/aW1hZ2UvcG5n/2310aeb4984f4005e562c0177ff4d546.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://media-manager-c.questera.ai/greta-media/88577bf33df42fc0146f97d319dec09e53e853cea0703950ad5359a5e5d96838b999b0f46937cf1ca2813cf9b0cbaa03/images/aW1hZ2UvcG5n/2310aeb4984f4005e562c0177ff4d546.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#030712",
+  "background_color": "#030712"
+}

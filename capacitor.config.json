@@ -1,0 +1,19 @@
+{
+  "appId": "com.max.multiwrapper",
+  "appName": "MAX Multi",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": ["web.max.ru"]
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#4488ff",
+      "sound": "beep.wav"
+    }
+  }
+}
